@@ -353,6 +353,9 @@
             grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
             gap: 2.5rem;
         }
+        .contact-info{
+            text-align: center;
+        }
 
         .contact-info h3 {
             font-family: 'Bebas Neue', sans-serif;
@@ -364,52 +367,8 @@
 
         .contact-item { margin-bottom: 0.75rem; font-size: 0.9rem; color: #555555; }
 
-        .contact-form { display: flex; flex-direction: column; gap: 0.6rem; }
-
-        .contact-form label { font-size: 0.82rem; font-weight: 600; color: #555555; text-transform: uppercase; letter-spacing: 0.5px; }
-
-        .contact-form input,
-        .contact-form textarea {
-            width: 100%;
-            padding: 0.7rem 0.9rem;
-            background: #ffffff;
-            border: 1px solid #dddddd;
-            border-radius: 0.4rem;
-            font-size: 0.95rem;
-            font-family: 'DM Sans', sans-serif;
-            color: #111111;
-            outline: none;
-            transition: border-color 0.2s;
-        }
-
-        .contact-form input:focus,
-        .contact-form textarea:focus { border-color: #ff9900; }
-
-        .contact-form textarea { height: 7rem; resize: vertical; }
-
-        .submit-btn {
-            background: #ffd814;
-            color: #131921;
-            border: none;
-            padding: 0.75rem;
-            border-radius: 0.4rem;
-            font-size: 0.95rem;
-            font-weight: 700;
-            cursor: pointer;
-            font-family: 'DM Sans', sans-serif;
-            transition: background 0.2s;
-        }
-
-        .submit-btn:hover { background: #ff9900; }
-                footer {
-            background: #131921;
-            border-top: 3px solid #ff9900;
-            text-align: center;
-            padding: 1.5rem 2rem;
-            font-size: 0.88rem;
-            color: #aaaaaa;
-        }
-
+        
+        
         footer a { color: #ff9900; text-decoration: none; margin: 0 0.5rem; }
         footer a:hover { text-decoration: underline; }
        
